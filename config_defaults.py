@@ -18,12 +18,16 @@ MQTT_KEEPALIVE = 60
 MQTT_CLIENT_ID = "esp_mqtt"
 MQTT_USERNAME = None
 MQTT_PASSWORD = None
+MQTT_TLS_ENABLED = False
+MQTT_TLS_CA_CERTS = None
+MQTT_TLS_INSECURE = False
 
-# ESP API
+# ESP API (v3)
 ESP_API_URL = "https://developer.sepush.co.za/business/3.0/"
 ESP_AREA_ID = "za_wc_cpt_replace_with_v3_id"
 ESP_TEST = False
 ESP_REFRESH_API_COUNTS_SECONDS = 10 * 60  # 10 minutes
+ESP_FAILURE_BACKOFF_SECONDS = 15 * 60  # 15 minutes backoff on API errors
 
 # Homie Standard Items
 # https://homieiot.github.io/specification/spec-core-v4_0_0/
