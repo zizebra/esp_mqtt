@@ -20,8 +20,8 @@ MQTT_USERNAME = None
 MQTT_PASSWORD = None
 
 # ESP API
-ESP_API_URL = "https://developer.sepush.co.za/business/2.0/"
-ESP_AREA_ID = "capetown-7-gardens"
+ESP_API_URL = "https://developer.sepush.co.za/business/3.0/"
+ESP_AREA_ID = "za_wc_cpt_replace_with_v3_id"
 ESP_TEST = False
 ESP_REFRESH_API_COUNTS_SECONDS = 10 * 60  # 10 minutes
 
